@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dexter Alexis Yan — 2D & 3D Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay"></div>
+  </header>
+  <main class="container">
+    <section class="card profile" aria-labelledby="name">
+      <img class="avatar" src="assets/user.jpeg" alt="Profile photo" onerror="this.src='assets/avatar.svg'">
+      <h1 id="name">Dexter Alexis Yan</h1>
+      <p class="subtitle">2D & 3D Artist</p>
+      <p class="bio">Saya adalah mahasiswa dari Universitas Ma Chung jurusan Desain Komunikasi Visual, hobi dalam mengubah imajinasi menjadi kenyataan.</p>
+    </section>
+
+    <section class="card portfolio" aria-labelledby="portfolio-title">
+      <div class="section-header">
+        <span class="icon" aria-hidden="true">🎨</span>
+        <h2 id="portfolio-title">My Portfolio</h2>
+      </div>
+      <div class="gallery" id="gallery" aria-live="polite">
+        <figure class="gallery-item">
+          <img src="assets/room-blue-render.png" alt="3D room render with bed, door, and blinds" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22225%22%3E%3Crect width=%22300%22 height=%22225%22 fill=%22%23f0f3f8%22/%3E%3Ctext x=%22150%22 y=%22112%22 font-size=%2214%22 fill=%22%23607a99%22 text-anchor=%22middle%22%3EImage placeholder%3C/text%3E%3C/svg%3E'">
+          <figcaption>Room Render</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/glitch-type-sli.png" alt="Glitch art with noisy red tones and text fragments" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22225%22%3E%3Crect width=%22300%22 height=%22225%22 fill=%22%23f0f3f8%22/%3E%3Ctext x=%22150%22 y=%22112%22 font-size=%2214%22 fill=%22%23607a99%22 text-anchor=%22middle%22%3EImage placeholder%3C/text%3E%3C/svg%3E'">
+          <figcaption>Glitch Texture</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/city-night.jpeg" alt="Night cityscape with lights across hills" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22225%22%3E%3Crect width=%22300%22 height=%22225%22 fill=%22%23f0f3f8%22/%3E%3Ctext x=%22150%22 y=%22112%22 font-size=%2214%22 fill=%22%23607a99%22 text-anchor=%22middle%22%3EImage placeholder%3C/text%3E%3C/svg%3E'">
+          <figcaption>City at Night</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/festival-sketch.jpeg" alt="Pencil drawing of children celebrating with bamboo instruments" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22225%22%3E%3Crect width=%22300%22 height=%22225%22 fill=%22%23f0f3f8%22/%3E%3Ctext x=%22150%22 y=%22112%22 font-size=%2214%22 fill=%22%23607a99%22 text-anchor=%22middle%22%3EImage placeholder%3C/text%3E%3C/svg%3E'">
+          <figcaption>Festival Sketch</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card connect" aria-labelledby="connect-title">
+      <div class="section-header">
+        <span class="icon" aria-hidden="true">🔗</span>
+        <h2 id="connect-title">Connect</h2>
+      </div>
+      <div class="links">
+        <a class="link" href="mailto:dexteralexisyan@gmail.com">
+          <img src="assets/email.svg" alt="Email">
+          <span>Email</span>
+        </a>
+        <a class="link" href="https://dexteralexisyan.blogspot.com/2025/12/portfolio.html" target="_blank" rel="noopener">
+          <img src="assets/share.svg" alt="More Portfolio">
+          <span>More Portfolio</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">© 2025 Dexter Alexis Yan. Inspired by CSS Zen Garden.</footer>
